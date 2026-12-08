@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Wallace;Madison;;;
+FN:Madison Wallace
+ORG:MBW Services LLC
+TITLE:Founder
+EMAIL;TYPE=INTERNET,WORK:madison@mbwservice.com
+URL:https://mbwservice.com
+item1.URL:https://www.linkedin.com/in/madisonbwallace
+item1.X-ABLabel:LinkedIn
+NOTE:Book a call: https://calendly.com/mbwservices/quick-connect
+ADR;TYPE=WORK:;;;Rockwall;TX;;
+END:VCARD
